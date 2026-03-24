@@ -5,7 +5,7 @@ import dj_database_url
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-SECRET_KEY = os.environ.get('SECRET_KEY', 'your-current-local-secret-key') DEBUG = os.environ.get('DEBUG','False') == True
+SECRET_KEY = os.environ.get('SECRET_KEY', 'your-current-local-secret-key') 
 
 DEBUG = True
 
@@ -58,8 +58,7 @@ WSGI_APPLICATION = 'ecommerce.wsgi.application'
 
 DATABASES = {
     'default': dj_database_url.config(default='sqlite:///db.sqlite3',
-    conn_max_age=600 )
-    }
+    conn_max_age=600 )}
 
 
 AUTH_PASSWORD_VALIDATORS = [
